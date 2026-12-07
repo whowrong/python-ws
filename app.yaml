@@ -6,7 +6,7 @@ env:
   UUID: 6629769b-4611-4b7f-a74b-ac32c823417b
   NAME: wasmer-fr
   SUB_PATH: s-f26337da
-  DOMAIN: wasmer-fr-whowrong.wasmer.app
+  DOMAIN: wasmer-fr.wasmer.app
   AUTO_ACCESS: "true"
 locality:
   regions:
