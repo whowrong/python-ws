@@ -1,13 +1,13 @@
 kind: wasmer.io/App.v0
-name: wasmer-sg
+name: wasmer-de
 owner: whowrong
 package: .
 env:
   UUID: 6629769b-4611-4b7f-a74b-ac32c823417b
-  NAME: wasmer-la
+  NAME: wasmer-de
   SUB_PATH: s-f26337da
-  DOMAIN: wasmer-sg-whowrong.wasmer.app
+  DOMAIN: wasmer-de-whowrong.wasmer.app
   AUTO_ACCESS: "true"
 locality:
   regions:
-    - us-losa1
+    - de-falkenstein
